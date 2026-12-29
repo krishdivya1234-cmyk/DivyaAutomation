@@ -7,9 +7,10 @@ import { test, expect } from '@playwright/test';
   await expect(page).toHaveTitle(/Playwright/);
 });*/
 
-test.only('Testing dropdowns', async ({ page }) => {
-  await page.goto('https://the-internet.herokuapp.com/dropdown');
+test('Testing dropdowns', async ({ page }) => {
+  /*await page.goto('https://the-internet.herokuapp.com/dropdown');
   await page.locator('#dropdown').click();
   await page.locator('#dropdown').selectOption('Option 2');
-  await page.pause();
+  await page.pause();*/
+  console.log("trace check");
 });

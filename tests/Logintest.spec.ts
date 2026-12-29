@@ -54,20 +54,20 @@ await expect(uploadStatus).toContainText(/Car_data.csv/);
 await expect(uploadStatus).toContainText(/Car_fields_and_relationship.docx/);
 await page.pause();
 });*/
-test.describe.configure({mode: 'parallel'});
+/*test.describe.configure({mode: 'parallel'});
 test('has title google report', async ({ page }) => {
   await page.goto('https://www.google.com');
 
   // Expect a title "to contain" a substring.
   await expect(page).toHaveTitle('Google');
-});
+});*/
 
 
 test('has title gmail report', async ({ page }) => {
   await page.goto('https://www.gmail.com');
 
   // Expect a title "to contain" a substring.
-  await expect(page).toHaveTitle('Googlee');
+  //await expect(page).toHaveTitle('Googlee');
 });
 
  

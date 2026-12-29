@@ -1,4 +1,4 @@
-import { test as base, page} from '@playwright/test';
+//import { test as base, page} from '@playwright/test';
 
 /*test('testing custom fixture', async ({ page }) => {
   await page.goto('https://playwright.dev/');
@@ -15,3 +15,8 @@ base.extend<loggeduser> {
     await page.getb
   }
 }*/
+import { test } from '@playwright/test';
+
+test('has title', async ({ page }) => {
+ console.log("new custom fix");
+});
